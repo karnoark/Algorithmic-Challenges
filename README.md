@@ -38,6 +38,7 @@ Tracking my problem solving journey
 | [0002-add-two-numbers](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0069-sqrtx) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Newton's Method
 |  |
 | ------- |
@@ -103,6 +104,7 @@ Tracking my problem solving journey
 | ------- |
 | [0002-add-two-numbers](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0206-reverse-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
 | ------- |
