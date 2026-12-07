@@ -79,11 +79,13 @@ Tracking my problem solving journey
 | ------- |
 | [0242-valid-anagram](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0344-reverse-string) |
+| [0394-decode-string](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0394-decode-string) |
 | [0567-permutation-in-string](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0567-permutation-in-string) |
 ## Stack
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0155-min-stack) |
+| [0394-decode-string](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
@@ -110,6 +112,7 @@ Tracking my problem solving journey
 | ------- |
 | [0002-add-two-numbers](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0394-decode-string) |
 ## Tree
 |  |
 | ------- |
