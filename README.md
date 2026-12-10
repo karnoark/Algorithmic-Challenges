@@ -14,6 +14,7 @@ Tracking my problem solving journey
 | [0704-binary-search](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1732-find-the-highest-altitude](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1732-find-the-highest-altitude) |
 ## Binary Search
@@ -38,6 +39,7 @@ Tracking my problem solving journey
 | [0002-add-two-numbers](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0069-sqrtx) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Newton's Method
 |  |
@@ -51,6 +53,7 @@ Tracking my problem solving journey
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/karnoark/Algorithmic-Challenges/tree/master/0410-split-array-largest-sum) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/karnoark/Algorithmic-Challenges/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 ## Prefix Sum
 |  |
 | ------- |
